@@ -1,4 +1,5 @@
-## Hi there 👋
+<img width="996" height="560" alt="Adobe Express - file (1)" src="https://github.com/user-attachments/assets/f915ff6e-ad8c-4da0-8783-cfcfa628f0aa" />
+
 
 <!--
 **applesqueak/applesqueak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
