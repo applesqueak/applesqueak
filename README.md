@@ -1,5 +1,11 @@
-<img width="996" height="560" alt="Adobe Express - file (1)" src="https://github.com/user-attachments/assets/f915ff6e-ad8c-4da0-8783-cfcfa628f0aa" />
+<img src="https://github.com/user-attachments/assets/22c5edf7-43e8-4579-942e-5800e954c67f" align="left" width="400" style="margin-right: 30px;">
 
+<br><br>
+<div>
+  <font color="#BDE1FF" size="7" face="Georgia, serif"><b>"cool caleb line here"</b></font>
+  <hr align="left" width="300" style="height: 1px; border: none; background-color: #30363d; margin: 10px 0 15px 0;">
+  <p>probably information about you here</p>
+  <p><sub><small>⚠︎ dead dove, do not eat
 
 <!--
 **applesqueak/applesqueak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
